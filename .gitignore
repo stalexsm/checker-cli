@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Виртуальное окружение
+.venv/
+
+# Кэши инструментов
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+.DS_Store
+
+# uv
+# uv.lock коммитим: фиксирует версии зависимостей
